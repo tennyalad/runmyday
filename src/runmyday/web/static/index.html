@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Run my day</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='%231e4a38'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="sheet">
+      <header class="masthead">
+        <div>
+          <p class="kicker">Morning briefing</p>
+          <h1>Run my day</h1>
+          <p id="greeting" class="greeting">Preparing the briefing…</p>
+          <p id="date-line" class="date-line"></p>
+        </div>
+        <button id="refresh" type="button">Refresh</button>
+      </header>
+
+      <p id="banner" class="banner" hidden></p>
+      <p id="headline" class="headline" aria-live="polite"></p>
+      <p id="composer-note" class="quiet"></p>
+      <ul id="sources" class="sources"></ul>
+
+      <section id="today-section">
+        <h2>Today</h2>
+        <p id="today-intro" class="intro"></p>
+        <div id="today" class="stack"></div>
+      </section>
+
+      <section>
+        <h2>Coming up</h2>
+        <p id="coming-intro" class="intro"></p>
+        <div id="coming" class="stack"></div>
+      </section>
+
+      <section>
+        <h2>People waiting on you</h2>
+        <p id="waiting-intro" class="intro"></p>
+        <div id="waiting" class="stack"></div>
+      </section>
+
+      <section>
+        <h2>Deadlines and admin</h2>
+        <p id="deadlines-intro" class="intro"></p>
+        <div id="deadlines" class="stack"></div>
+      </section>
+
+      <section id="crm-section" hidden>
+        <h2>CRM</h2>
+        <p id="crm-intro" class="intro"></p>
+        <div id="crm-warnings"></div>
+        <h3>Today's meetings</h3>
+        <div id="crm-meetings" class="stack"></div>
+        <h3>Stale opportunities</h3>
+        <div id="crm-stale" class="stack"></div>
+        <h3>Pipeline closing this month</h3>
+        <div id="crm-pipeline" class="stack"></div>
+      </section>
+
+      <footer>
+        <p id="assistant-note"></p>
+      </footer>
+    </main>
+    <noscript>This page needs JavaScript to load the briefing.</noscript>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
